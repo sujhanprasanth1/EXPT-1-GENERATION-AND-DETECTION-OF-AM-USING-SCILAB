@@ -59,12 +59,14 @@ PROCEDURE
  Type your code in New Editor 
  Save the file 
 # TABULATION
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/4df570bf-2390-4c9a-86a2-27d671971256" />
 
-# CALCULATION
 
-# MODEL GRAPH 
+# OUTPUT
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/7563c1dc-210d-4eff-966d-51ce7a5ec270" />
+
 
 # RESULT
-
+Thus the AM wave has been generated and simulated successfully.
 
 
