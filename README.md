@@ -59,12 +59,14 @@ PROCEDURE
  Type your code in New Editor 
  Save the file 
 # TABULATION
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/67b26eeb-8be5-408b-ab14-ff0259841313" />
 
-# CALCULATION
 
-# MODEL GRAPH 
+# OUTPUT
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/8f213552-6d1d-4da0-8b19-3dca7a24d772" />
+
 
 # RESULT
-
+Thus the AM signal has been simulated successfully
 
 
